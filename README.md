@@ -99,7 +99,8 @@ Results from my cluster (full output in `evidence/q1-deployment.txt`):
 - `/actuator/health` shows `db: UP (MySQL)`, so the backend reaches MySQL through the Service DNS name.
 - Persistence: MySQL was scaled to 0 and back to 1 during the alert test; the new pod mounted the same PVC and `db` was `UP` again.
 
-Screenshot: `screenshots/01-frontend-menu.png`.
+Screenshots: `screenshots/01-frontend-menu.png` (menu loaded), `screenshots/01b-frontend-order-placed.png`
+(after clicking *Place demo order*: "Demo order received — FOOD-..."). Final state: `evidence/final-cluster-state.txt`.
 
 ## Q2 - Monitoring
 
@@ -200,6 +201,7 @@ Evidence: `screenshots/07-grafana-dashboard.png`, `08-grafana-alert-rule.png`, `
 | File | Shows |
 |---|---|
 | `01-frontend-menu.png` | Angular UI loading the menu from the backend |
+| `01b-frontend-order-placed.png` | demo order placed from the UI |
 | `02-actuator-prometheus.png` | `/actuator/prometheus` output |
 | `03-prometheus-targets.png` | backend (2 pods) and kube-state-metrics targets UP |
 | `04/05/06-promql-query*.png` | the three PromQL queries |
