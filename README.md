@@ -36,15 +36,15 @@ Prometheus --> kube-state-metrics ;  Grafana --> Prometheus
 
 | Image | Registry link |
 |---|---|
-| `harshdubey23/food-backend:1.0.0` | https://hub.docker.com/r/harshdubey23/food-backend |
-| `harshdubey23/food-frontend:1.0.0` | https://hub.docker.com/r/harshdubey23/food-frontend |
+| `harshdubeydev/food-backend:1.0.0` | https://hub.docker.com/r/harshdubeydev/food-backend |
+| `harshdubeydev/food-frontend:1.0.0` | https://hub.docker.com/r/harshdubeydev/food-frontend |
 
 ```powershell
-docker build -t harshdubey23/food-backend:1.0.0 backend
-docker build -t harshdubey23/food-frontend:1.0.0 frontend
+docker build -t harshdubeydev/food-backend:1.0.0 backend
+docker build -t harshdubeydev/food-frontend:1.0.0 frontend
 docker login
-docker push harshdubey23/food-backend:1.0.0
-docker push harshdubey23/food-frontend:1.0.0
+docker push harshdubeydev/food-backend:1.0.0
+docker push harshdubeydev/food-frontend:1.0.0
 ```
 
 The backend reads its MySQL connection only from environment variables

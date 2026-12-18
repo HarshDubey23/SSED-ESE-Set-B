@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: harshdubey23/food-backend:1.0.0
+          image: harshdubeydev/food-backend:1.0.0
           ports:
             - containerPort: 8080
           envFrom:

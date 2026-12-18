@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: harshdubey23/food-frontend:1.0.0
+          image: harshdubeydev/food-frontend:1.0.0
           ports:
             - containerPort: 80
           resources:
